@@ -1,5 +1,23 @@
 {
   "nodes": {
+    "flake-utils": {
+      "inputs": {
+        "systems": "systems"
+      },
+      "locked": {
+        "lastModified": 1794427683,
+        "narHash": "sha256-o7ey9gEilsxaifqJWnBDlYSKbNWYQYtKwDyXeZU2kaU=",
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
+        "type": "github"
+      },
+      "original": {
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "type": "github"
+      }
+    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -7,11 +25,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794963576,
-        "narHash": "sha256-+CPrP74GDJ63f7bgEFC9Av4hbxc7K9WUNv1ZVRifRe8=",
+        "lastModified": 1795268568,
+        "narHash": "sha256-1RJm4DEu7YHJv94sjSY7sjqT+kHx/AUwmtUN4dtFBUo=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "2b13c9cb3aa20653e6f8ee0b7f8331a53ea9b0a9",
+        "rev": "6857c7f7c338ad181729c52071386b0d3afa24bc",
         "type": "github"
       },
       "original": {
@@ -75,21 +93,22 @@
     },
     "openanime": {
       "inputs": {
+        "flake-utils": "flake-utils",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1795177357,
-        "narHash": "sha256-WrlooiC7O0NF4C+h7kHmFtBIRVKAEUhzboiZn8QM2IY=",
-        "owner": "OpenAnime",
-        "repo": "desktop-ts",
-        "rev": "72674c37a9b2557ae59539a2f0a24f666cff78ae",
+        "lastModified": 1795270134,
+        "narHash": "sha256-GWuKgpcE9gSUFbXeZzc1wxMkwXp9HRmLdX9t4bSnBSg=",
+        "owner": "tempestian",
+        "repo": "openanime-nix",
+        "rev": "0b6e64685b98ff0191d896833c7c6658764738a4",
         "type": "github"
       },
       "original": {
-        "owner": "OpenAnime",
-        "repo": "desktop-ts",
+        "owner": "tempestian",
+        "repo": "openanime-nix",
         "type": "github"
       }
     },
@@ -100,6 +119,21 @@
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
         "openanime": "openanime"
+      }
+    },
+    "systems": {
+      "locked": {
+        "lastModified": 1791244623,
+        "narHash": "sha256-uuanbkFk8a313Zfrxdcz8Us/yQtaxNnKJtX8v0ZPpd8=",
+        "owner": "nix-systems",
+        "repo": "default",
+        "rev": "d36eeed142f88b5a636f2e3856a53c61654cf29b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-systems",
+        "repo": "default",
+        "type": "github"
       }
     }
   },

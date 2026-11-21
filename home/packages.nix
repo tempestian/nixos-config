@@ -1,12 +1,5 @@
-{ pkgs, inputs, vars, ... }:
-let
-  openanime = inputs.openanime.packages.${vars.system}.default.overrideAttrs (old: {
-    yarnOfflineCache = pkgs.fetchYarnDeps {
-      yarnLock = "${old.src}/yarn.lock";
-      hash = "sha256-kUFtdnDKk4KIIobBSr0tOnm8zUrxGX/wXNsl++jr4Eo=";
-    };
-  });
-in
+{ pkgs, ... }:
+
 {
   home.packages = with pkgs; [
     firefox

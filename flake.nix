@@ -5,7 +5,7 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nix-flatpak.url = "github:gmodena/nix-flatpak?ref=v0.7.0";
     openanime = {
-      url = "github:OpenAnime/desktop-ts";
+      url = "github:tempestian/openanime-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     inir = {
@@ -14,7 +14,7 @@
     };
   };
 
-  outputs = { nixpkgs, home-manager, nix-flatpak, openanime, inir, ... }@inputs:
+  outputs = { nixpkgs, home-manager, nix-flatpak, inir, openanime, ... }@inputs:
     let
       vars = import ./vars.nix;
     in
@@ -29,6 +29,9 @@
           home-manager.nixosModules.home-manager
           {
             home-manager.useGlobalPkgs = true;
+            nixpkgs.overlays = [
+              openanime.overlays.default
+            ];
             home-manager.useUserPackages = true;
             home-manager.backupFileExtension = "hm-bak";
             home-manager.extraSpecialArgs = { inherit inputs vars; };
