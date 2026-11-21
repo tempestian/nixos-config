@@ -99,11 +99,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795273015,
-        "narHash": "sha256-X2RGpBZnbePwBecFNj0B8QUs4JvMuvKe55/aL3Wjqw8=",
+        "lastModified": 1795274142,
+        "narHash": "sha256-WeOFbIHPmBoZyMQC/tOIqHtHIfQgdi6RGlOnfD/ynDs=",
         "owner": "tempestian",
         "repo": "openanime-nix",
-        "rev": "aecae946c17ffbbf118f084f765948f2507e6a2a",
+        "rev": "c54356ca7f51c503a43774ec44b34273e252baa5",
         "type": "github"
       },
       "original": {
