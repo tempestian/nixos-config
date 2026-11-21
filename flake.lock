@@ -27,11 +27,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794567581,
-        "narHash": "sha256-Y/iioZ3yEKmxcn91pXTYPpcCmEHXWQZH4VTo0U/rcGU=",
+        "lastModified": 1795252110,
+        "narHash": "sha256-gm9QYzoEmTx5/yJPz0+mS8/kV1EGzHWb9SX7M3MWsfs=",
         "owner": "tempestian",
         "repo": "iNiR",
-        "rev": "0e5fdafb155dd519d7d30db8dbe62080057123aa",
+        "rev": "64034370e0acd2e7918892271194b00931027b3b",
         "type": "github"
       },
       "original": {
