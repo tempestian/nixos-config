@@ -24,6 +24,7 @@ in
       };
       networking.nameservers = [ "127.0.0.1" ];
       networking.firewall.enable = true;
+      networking.firewall.allowedTCPPorts = [ 8765 ];
 
       services.dnscrypt-proxy = {
         enable = true;
