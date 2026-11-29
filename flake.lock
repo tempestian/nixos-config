@@ -118,7 +118,28 @@
         "inir": "inir",
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
-        "openanime": "openanime"
+        "openanime": "openanime",
+        "sekailab-mc": "sekailab-mc"
+      }
+    },
+    "sekailab-mc": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1795972886,
+        "narHash": "sha256-saSNQp990d+lSxrDT10JwOZA28aw+YhIAnQrIfKb6Gc=",
+        "owner": "mkkurisu",
+        "repo": "SekaiLab_MC",
+        "rev": "3bec51c5453db0761874f334118c5eeffca7e12d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mkkurisu",
+        "repo": "SekaiLab_MC",
+        "type": "github"
       }
     },
     "systems": {

@@ -38,5 +38,6 @@
     goverlay
     prismlauncher
     jdk21
+    sekailab-mc
   ];
 }
