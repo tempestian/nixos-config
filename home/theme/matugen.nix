@@ -4,8 +4,20 @@ let
   home = config.home.homeDirectory;
   toml = pkgs.formats.toml { };
 
-  c = name: "{{colors.${name}.default.hex}}";
-  s = name: "{{colors.${name}.default.hex_stripped}}";
+  customColors = {
+    red = palette.base.red;
+    green = palette.base.green;
+    yellow = palette.base.yellow;
+    blue = palette.base.blue;
+    magenta = palette.base.pink;
+    cyan = palette.base.teal;
+  };
+
+  c = name: customColors.${name} or "{{colors.${name}.default.hex}}";
+  s = name:
+    if builtins.hasAttr name customColors
+    then lib.removePrefix "#" customColors.${name}
+    else "{{colors.${name}.default.hex_stripped}}";
 
   kitty = pkgs.writeText "matugen-kitty.conf" ''
     foreground ${c "on_surface"}
@@ -241,15 +253,6 @@ let
   template = input: output: extra: { input_path = "${input}"; output_path = "${home}/${output}"; } // extra;
 
   matugenConfig = {
-    config.custom_colors = {
-      red = palette.base.red;
-      green = palette.base.green;
-      yellow = palette.base.yellow;
-      blue = palette.base.blue;
-      magenta = palette.base.pink;
-      cyan = palette.base.teal;
-    };
-
     templates = {
       kitty = template kitty ".config/kitty/matugen-colors.conf" {
         post_hook = "pkill -USR1 -x kitty || true";
