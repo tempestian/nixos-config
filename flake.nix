@@ -39,6 +39,7 @@
             ];
             home-manager.useUserPackages = true;
             home-manager.backupFileExtension = "hm-bak";
+            home-manager.overwriteBackup = true;
             home-manager.extraSpecialArgs = { inherit inputs vars; };
             home-manager.users.${vars.username} = import ./home;
             home-manager.sharedModules = [
