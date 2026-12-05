@@ -12,13 +12,8 @@
       url = "github:tempestian/iNiR/fix-nix-support";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    sekailab-mc = {
-      url = "github:mkkurisu/SekaiLab_MC";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
-  };
-
-  outputs = { nixpkgs, home-manager, nix-flatpak, inir, openanime, sekailab-mc, ... }@inputs:
+  outputs = { nixpkgs, home-manager, nix-flatpak, inir, openanime, ... }@inputs:
     let
       vars = import ./vars.nix;
     in
@@ -35,7 +30,6 @@
             home-manager.useGlobalPkgs = true;
             nixpkgs.overlays = [
               openanime.overlays.default
-              sekailab-mc.overlays.default
             ];
             home-manager.useUserPackages = true;
             home-manager.backupFileExtension = "hm-bak";

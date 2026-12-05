@@ -9,6 +9,7 @@
       "org.vinegarhq.Sober"
       "net.retrodeck.retrodeck"
       "io.itch.itch"
+      "com.discordapp.Discord"
     ];
   };
 }
