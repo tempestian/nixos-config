@@ -118,7 +118,28 @@
         "inir": "inir",
         "nix-flatpak": "nix-flatpak",
         "nixpkgs": "nixpkgs",
-        "openanime": "openanime"
+        "openanime": "openanime",
+        "sticker-bot": "sticker-bot"
+      }
+    },
+    "sticker-bot": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796992532,
+        "narHash": "sha256-ZKYL5i1yJtOkecSVUhHGZe9Zf4htuXG/rn/egqaIogQ=",
+        "owner": "tempestian",
+        "repo": "sticker-bot",
+        "rev": "e941804e896511ad768043d17e6b8cdee35fe278",
+        "type": "github"
+      },
+      "original": {
+        "owner": "tempestian",
+        "repo": "sticker-bot",
+        "type": "github"
       }
     },
     "systems": {

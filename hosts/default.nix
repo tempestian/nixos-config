@@ -18,5 +18,6 @@
 
   my.network.ttlFix.enable = true;
   my.network.zapret.enable = true;
+  services.stickerbot.enable = true;
   my.cpu.disableBoost = true;
 }

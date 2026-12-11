@@ -4,6 +4,10 @@
     home-manager.url = "github:nix-community/home-manager";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
     nix-flatpak.url = "github:gmodena/nix-flatpak?ref=v0.7.0";
+    sticker-bot = {
+      url = "github:tempestian/sticker-bot";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     openanime = {
       url = "github:tempestian/openanime-nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -23,6 +27,7 @@
         specialArgs = { inherit inputs vars; };
         modules = [
           ./hosts
+          inputs.sticker-bot.nixosModules.default
           nix-flatpak.nixosModules.nix-flatpak
           inir.nixosModules.default
           home-manager.nixosModules.home-manager
