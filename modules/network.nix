@@ -35,11 +35,8 @@ in
         };
       };
 
-      systemd.services.dnscrypt-proxy = {
-        after = [ "network-online.target" ];
-        wants = [ "network-online.target" ];
-        serviceConfig.TimeoutStartSec = "15";
-      };
+      systemd.services.dnscrypt-proxy.serviceConfig.RestartSec = 2;
+      systemd.services.NetworkManager-wait-online.enable = false;
     }
 
     (lib.mkIf cfg.ttlFix.enable {
