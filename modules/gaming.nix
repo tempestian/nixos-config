@@ -35,7 +35,6 @@
 
   environment.systemPackages = with pkgs; [
     heroic
-    goverlay
     prismlauncher
     jdk21
   ];
